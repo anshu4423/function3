@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<htmL>
+    <body>
+        <p>FUNCTION CAN ACCESS VARIABLE DEFINED INSIDE THE FUNCTION</p>
+        <button type="BUTTON" onclick="myFunction()">CLICK ME</button>
+        <p id="demo"></p>
+        <p id="demo1"></p>
+        <script>
+
+            var b = 5;
+            function myFunction() {
+                var a = 4;
+                Document.getElementById("demo").innerHTML = b * a;
+            }
+            Document.getElementById("demo1").innerHTML = a;
+            Document.getElementById("demo2").innerHTML = b;
+        </script>
+        
+    </body>
+</html>
